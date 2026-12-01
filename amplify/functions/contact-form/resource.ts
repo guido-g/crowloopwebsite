@@ -4,6 +4,7 @@ import { defineFunction } from "@aws-amplify/backend";
 export const contactForm = defineFunction({
   name: "contact-form",
   entry: "./handler.ts",
+  runtime: 24,
   timeoutSeconds: 15,
   environment: {
     CONTACT_FORM_TO_ADDRESS: "project@crowloop.studio",
