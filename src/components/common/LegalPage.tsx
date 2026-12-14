@@ -53,8 +53,7 @@ function renderBody(body: string | string[] | undefined): ReactNode {
  * Shared shell for the four footer-only legal pages (Section 9) — plain, compliant copy, no
  * Russell voice. Haftungsausschluss is still placeholder/blindtext until real legal text is
  * organized separately, so it keeps the placeholder banner. Impressum, Datenschutzerklärung, and
- * AGB have real content (a few Impressum fields — VAT ID — still pending final setup, tracked in
- * README), so they skip the placeholder banner.
+ * AGB have real content, so they skip the placeholder banner.
  * A section is either flat (`body`, string or string[]) or grouped into named `subsections`
  * (used by Datenschutzerklärung's numbered structure); each subsection's `body` is one or more
  * paragraphs.

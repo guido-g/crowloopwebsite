@@ -58,7 +58,6 @@ Carried over from the design doc's Section 7 checklist — the site is fully bui
 
 - **Contact form** submits client-side only (mocked, see the `TODO(backend)` in `src/pages/Contact.tsx`) until a business email + AWS Amplify/SES backend exist.
 - **Legal pages**: Impressum and Datenschutzerklärung now have real content (`src/i18n/locales/{en,de}/legal.json`), both **due for revision by 01.09.2026**:
-  - **Umsatzsteuer-ID** (Impressum) is `000000000` — replace once a real VAT ID exists.
   - **Business email** (Impressum + Datenschutz) is the founder's personal Gmail (`guido.goe@gmail.com`) — replace once a company email is set up (same address is also used as the Contact page fallback and in `src/pages/Contact.tsx`).
   - **Site URL** — verify `SITE_URL` in `src/seo/routes.ts` (currently `https://crowloopstudio.com`) is the actual production domain; it feeds canonical links, the sitemap, and OG image URLs.
   - **Third-party services in Datenschutz** (AWS hosting, YouTube, Google Fonts, Google reCAPTCHA) were pre-emptively disclosed for future use, per the source doc. Before launch, confirm each is actually true for the live deployment:
